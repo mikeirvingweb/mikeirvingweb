@@ -59,12 +59,14 @@ I enjoy contributing to Open Source Software, and sharing my own projects.
 
 **Forthcoming events I am speaking or appearing at:**
 
-📅 November 27th 2026, Everyman Cinema, Mailbox, Birmingham  
-[TechMids Conf: .NET, IoT and Hedgehogs!](https://conf.techmids.org/)  
+⏰ To be announced  
 
 ---
 
 **Past events I have personally presented talks and demos, or appeared at:**
+
+📅 November 27th 2026, Everyman Cinema, Mailbox, Birmingham  
+[TechMids Conf: .NET, IoT and Hedgehogs!](https://conf.techmids.org/)  
 
 📅 November 21st 2026, International Convention Centre, Belfast  
 [Northern Ireland Developer Conference: Local AI at the End of the Tunnel](https://nidevconf.com/)  
