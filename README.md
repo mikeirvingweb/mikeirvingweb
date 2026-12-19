@@ -59,7 +59,8 @@ I enjoy contributing to Open Source Software, and sharing my own projects.
 
 **Forthcoming events I am speaking or appearing at:**
 
-⏰ To be announced  
+📅 February 25th 2027, King's Conference Centre, Norwich  
+[nor(DEV): con - .NET, IoT and Hedgehogs!](https://nordevcon.com/)  
 
 ---
 
